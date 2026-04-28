@@ -1,0 +1,6 @@
+{
+  "name": "Smart Voice School Bell",
+  "description": "A bilingual smart school bell system with AI voice announcements, custom schedules, and offline support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
